@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formpenggajian.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formpenggajian.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formmenuutama.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formmenuutama.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formlogin.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formkaryawan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formkaryawan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formjabatan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formjabatan.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|c:\\uas\\visual studi code\\penggajianapp\\penggajianapp\\formjabatan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{96584A62-9C6F-463E-DC7D-8EB8BAC38764}|PenggajianApp\\PenggajianApp.vbproj|solutionrelative:penggajianapp\\formjabatan.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormPenggajian.Designer.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormPenggajian.Designer.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormPenggajian.Designer.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormPenggajian.Designer.vb",
+              "RelativeToolTip": "PenggajianApp\\FormPenggajian.Designer.vb",
+              "ViewState": "AgIAADABAAAAAAAAAAAAADABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-26T12:09:18.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMenuUtama.Designer.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormMenuUtama.Designer.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormMenuUtama.Designer.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormMenuUtama.Designer.vb",
+              "RelativeToolTip": "PenggajianApp\\FormMenuUtama.Designer.vb",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-26T12:06:10.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormLogin.Designer.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormLogin.Designer.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormLogin.Designer.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormLogin.Designer.vb",
+              "RelativeToolTip": "PenggajianApp\\FormLogin.Designer.vb",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-26T12:05:27.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormKaryawan.Designer.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormKaryawan.Designer.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormKaryawan.Designer.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormKaryawan.Designer.vb",
+              "RelativeToolTip": "PenggajianApp\\FormKaryawan.Designer.vb",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAYwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-26T12:03:46.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormJabatan.Designer.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormJabatan.Designer.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormJabatan.Designer.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormJabatan.Designer.vb",
+              "RelativeToolTip": "PenggajianApp\\FormJabatan.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-26T12:01:44.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormJabatan.vb",
+              "DocumentMoniker": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormJabatan.vb",
+              "RelativeDocumentMoniker": "PenggajianApp\\FormJabatan.vb",
+              "ToolTip": "C:\\UAS\\Visual Studi Code\\PenggajianApp\\PenggajianApp\\FormJabatan.vb",
+              "RelativeToolTip": "PenggajianApp\\FormJabatan.vb",
+              "ViewState": "AgIAAHYAAAAAAAAAAADwvwIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-23T16:56:21.381Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

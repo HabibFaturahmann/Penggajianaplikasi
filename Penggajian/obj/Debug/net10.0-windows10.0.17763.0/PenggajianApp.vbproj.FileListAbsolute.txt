@@ -1,0 +1,158 @@
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Black.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-BlackItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Bold.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-BoldItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraBold.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraLight.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Italic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Light.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-LightItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Medium.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-MediumItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Regular.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-SemiBold.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Thin.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ThinItalic.ttf
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\OFL.txt
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.exe
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.deps.json
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.runtimeconfig.json
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.pdb
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\BouncyCastle.Cryptography.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\Google.Protobuf.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Compression.LZ4.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Compression.LZ4.Streams.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Hash.xxHash.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\MySql.Data.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\QuestPDF.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\ZstdSharp.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\comerr64.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\gssapi64.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\k5sprt64.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\krb5_64.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\krbcc64.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-arm64\native\libqpdf.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-x64\native\libqpdf.so
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\qpdf.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\zlib1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\qpdf.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\zlib1.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\Microsoft.Windows.SDK.NET.dll
+C:\UAS\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\WinRT.Runtime.dll
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.AssemblyReference.cache
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormJabatan.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormKaryawan.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormLogin.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormMenuUtama.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormPenggajian.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormLaporanPenggajian.resources
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.GenerateResource.cache
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.AssemblyInfoInputs.cache
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.AssemblyInfo.vb
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.CoreCompileInputs.cache
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\Penggaji.9A2CE666.Up2Date
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.dll
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\refint\PenggajianApp.dll
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.pdb
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.genruntimeconfig.cache
+C:\UAS\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\ref\PenggajianApp.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Black.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-BlackItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Bold.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-BoldItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraBold.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraLight.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Italic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Light.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-LightItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Medium.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-MediumItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Regular.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-SemiBold.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-Thin.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\Lato-ThinItalic.ttf
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\LatoFont\OFL.txt
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.exe
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.deps.json
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.runtimeconfig.json
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\PenggajianApp.pdb
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\BouncyCastle.Cryptography.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\Google.Protobuf.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Compression.LZ4.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Compression.LZ4.Streams.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\K4os.Hash.xxHash.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\MySql.Data.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\QuestPDF.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\ZstdSharp.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\comerr64.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\gssapi64.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\k5sprt64.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\krb5_64.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\krbcc64.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-arm64\native\libqpdf.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\linux-x64\native\libqpdf.so
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\qpdf.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x64\native\zlib1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\qpdf.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\runtimes\win-x86\native\zlib1.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\Microsoft.Windows.SDK.NET.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\bin\Debug\net10.0-windows10.0.17763.0\WinRT.Runtime.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.AssemblyReference.cache
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormJabatan.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormKaryawan.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormLogin.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormMenuUtama.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormPenggajian.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.FormLaporanPenggajian.resources
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.GenerateResource.cache
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.AssemblyInfoInputs.cache
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.AssemblyInfo.vb
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.vbproj.CoreCompileInputs.cache
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\Penggaji.9A2CE666.Up2Date
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\refint\PenggajianApp.dll
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.pdb
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\PenggajianApp.genruntimeconfig.cache
+C:\UAS\Visual Studi Code\PenggajianApp\PenggajianApp\obj\Debug\net10.0-windows10.0.17763.0\ref\PenggajianApp.dll
